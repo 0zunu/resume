@@ -14,7 +14,7 @@ Developing and maintaining web applications, managing databases, optimizing appl
 
 <div class="entry-header"><strong>TVRI Nasional</strong> - IT Broadcast Internship <span class="entry-date">April 2025 - July 2025</span></div>
 
-Assisted in presentation programs, monitored pre-production and post-production processes, operated VMix, and supported coverage preparation.
+Assisted in presentation programs, monitored pre-production and post-production processes, operated vMix, and supported coverage preparation.
 
 <div class="entry-header"><strong>Korps Brimob Resimen III</strong> - Administrative Staff Internship <span class="entry-date">February 2020 - March 2020</span></div>
 
