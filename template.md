@@ -1,6 +1,6 @@
 # AZRIEL FIDZLIE
 
-Pasir Gunung Selatan, Kec. Cimanggis, Depok, West Java, Indonesia. | fidzlieazriel@gmail.com | www.azriel.id
+Depok, West Java, Indonesia. | fidzlieazriel@gmail.com | www.azriel.id
 
 ## Summary
 
