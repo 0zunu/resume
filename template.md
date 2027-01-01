@@ -1,6 +1,6 @@
 # AZRIEL FIDZLIE
 
-Depok, West Java, Indonesia. | fidzlieazriel@gmail.com | www.azriel.id
+fidzlieazriel@gmail.com | Depok, West Java, Indonesia. | www.azriel.id | linkedin.com/in/azriel-fidzlie
 
 ## Summary
 
@@ -12,11 +12,11 @@ I hold a Bachelor's degree in Information Systems from Bina Sarana Informatika U
 
 Developing and maintaining web applications, managing databases, optimizing application performance, and collaborating with the development team to design innovative software solutions.
 
-<div class="entry-header"><strong>TVRI Nasional</strong> - IT Broadcast Internship <span class="entry-date">April 2025 - July 2025</span></div>
+<div class="entry-header"><strong>Internship at TVRI Nasional</strong> - IT Broadcast <span class="entry-date">April 2025 - July 2025</span></div>
 
 Assisted in presentation programs, monitored pre-production and post-production processes, operated vMix, and supported coverage preparation.
 
-<div class="entry-header"><strong>Korps Brimob Resimen III</strong> - Administrative Staff Internship <span class="entry-date">February 2020 - March 2020</span></div>
+<div class="entry-header"><strong>Internship at Korps Brimob Polri</strong> - Administrative Staff <span class="entry-date">February 2020 - March 2020</span></div>
 
 Performed hardware maintenance, created document numbering, prepared assignment letters for zebra operations, and distributed assignment letters.
 
